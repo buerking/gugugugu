@@ -39,3 +39,7 @@ python scripts\check_no_secrets.py --staged
 ## Git
 
 仓库已 `git init` 并完成暂存；密钥文件已被 ignore。需要时再执行首次 `git commit`。
+
+## License
+
+本仓库采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。
